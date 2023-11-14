@@ -247,6 +247,46 @@ Content-Type: application/json
 
 ---
 
+## Create user
+**username exists**
+```json
+{
+  "username": [
+    {
+      "user_message": "It looks like this username is already taken"
+    }
+  ],
+  "username_suggestions": [
+    "username_1",
+    "username_28",
+    "username_774"
+  ],
+  "error_code": "duplicate-username"
+}
+```
+
+**Invalid email**
+```json
+{
+  "email": [
+    {
+      "user_message": "A properly formatted e-mail is required"
+    }
+  ],
+  "error_code": "validation-error"
+}
+```
+
+**success**
+```json
+{
+  "success": true,
+  "redirect_url": "http://localhost:18000/dashboard"
+}
+```
+
+---
+
 ## Update user password
 
 - success: 200  
