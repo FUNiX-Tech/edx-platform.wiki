@@ -99,7 +99,7 @@ Content-Type: application/json
 
 ## Example resposnes: 
 
-### Enrolled successfully
+**Enrolled successfully**
 ```json
 {
   "auto_enroll": true,
@@ -146,7 +146,7 @@ Content-Type: application/json
 }
 ```
 
-### Unenrolled successfully
+**Unenrolled successfully**
 ```json
 {
   "auto_enroll": true,
@@ -193,7 +193,7 @@ Content-Type: application/json
 }
 ```
 
-### Course not found
+**Course not found**
 ```json
 {
   "detail": "Not found."
@@ -201,7 +201,7 @@ Content-Type: application/json
 ```
 
 
-### Invalid identifiers
+**Invalid identifiers**
 ```json
 {
   "auto_enroll": true,
@@ -237,7 +237,7 @@ Content-Type: application/json
 }
 ```
 
-### Missing fields
+**Missing fields**
 ```json
 {
   "identifiers": ["This field is required."],
@@ -249,13 +249,14 @@ Content-Type: application/json
 
 ## Update user password
 
-success: 200
-invalid field: 400
-internal server error: 500
+- success: 200  
+- bad request: 400  
+- internal server error: 500  
 
+**schema**
 ```json
 {
-  "message": "Tên lỗi",
+  "message": "message",
   "errors": {
     "field1": ["tên lỗi"],
     "field2": ["tên lỗi"]
@@ -263,6 +264,7 @@ internal server error: 500
 }
 ```
 
+**invalid new password**
 ```json
 {
   "message": "Invalid new password",
@@ -274,12 +276,14 @@ internal server error: 500
 }
 ```
 
+**internal server error**
 ```json
 {
   "message": "Internal Server Error"
 }
 ```
 
+**success**
 ```json
 {
   "message": "Updated new password"
