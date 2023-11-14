@@ -1,7 +1,6 @@
 
 ## Create a user 
 ```http
-### create a user 
 POST http://localhost:18000/api/user/v1/account/registration/
 Content-Type: application/x-www-form-urlencoded
 
@@ -15,7 +14,6 @@ name=asdsd
 
 ## Update user password
 ```http
-### update password of a user
 POST http://localhost:18000/api/funix_portal/user/update_password
 Content-Type: application/json
 
@@ -38,8 +36,8 @@ If the supplied course data is valid and the enrollments were successful, an HTT
 
 The HTTP 200 response body contains a list of response data for each enrollment. 
 If a cohorts list is provided, additional 'cohort' keys will be added to the 'before' and 'after' states.
+Returns an analog to this JSON structure: 
 
-    Returns an analog to this JSON structure: 
 ```json
 {
         "action": "enroll",
@@ -65,7 +63,7 @@ If a cohorts list is provided, additional 'cohort' keys will be added to the 'be
 ```
 
 **Enroll**
-```htpp
+```http
 POST http://localhost:18000/api/bulk_enroll/v1/bulk_enroll
 Content-Type: application/json
 
