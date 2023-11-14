@@ -29,6 +29,10 @@ Content-Type: application/json
 
 ## Enroll/Unenroll multiple users in one or more coures
 
+Need to set `ENABLE_BULK_ENROLLMENT_VIEW` in lms.yml, studio.yml to `True` first.
+
+Currently auth validation is temporarily removed so anynomous can use this api.
+
 auto_enroll: When set to `true`, students will be enrolled as soon as they register.
 email_students: When set to `true`, students will be sent email notifications upon enrollment.
 action: "enroll" or "unenroll".
