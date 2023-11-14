@@ -40,26 +40,26 @@ Returns an analog to this JSON structure:
 
 ```json
 {
-        "action": "enroll",
+  "action": "enroll",
+  "auto_enroll": false,
+  "results": [
+    {
+      "email": "testemail@test.org",
+      "before": {
+        "enrollment": false,
         "auto_enroll": false,
-        "results": [
-            {
-                "email": "testemail@test.org",
-                "before": {
-                    "enrollment": false,
-                    "auto_enroll": false,
-                    "user": true,
-                    "allowed": false
-                },
-                "after": {
-                    "enrollment": true,
-                    "auto_enroll": false,
-                    "user": true,
-                    "allowed": false
-                }
-            }
-        ]
+        "user": true,
+        "allowed": false
+      },
+      "after": {
+        "enrollment": true,
+        "auto_enroll": false,
+        "user": true,
+        "allowed": false
+      }
     }
+  ]
+}
 ```
 
 **Enroll**
