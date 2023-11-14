@@ -11,6 +11,7 @@ name=asdsd
 &honor_code=True
 &country=VN
 ```
+---
 
 ## Update user password
 ```http
@@ -23,6 +24,9 @@ Content-Type: application/json
     "new_password": "new_password"
 }
 ```
+
+---
+
 ## Enroll/Unenroll multiple users in one or more coures
 
 auto_enroll: When set to `true`, students will be enrolled as soon as they register.
@@ -91,6 +95,7 @@ Content-Type: application/json
 }
 ```
 
+---
 
 ## Example resposnes: 
 
