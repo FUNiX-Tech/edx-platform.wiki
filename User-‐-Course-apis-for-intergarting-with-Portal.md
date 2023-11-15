@@ -10,10 +10,10 @@ name=asdsd
 &password=password
 &honor_code=True
 &country=VN
-&organization='Staging' 
+
 ```
 ---
-organization (optional)
+
 
 ## Update user password
 ```http
