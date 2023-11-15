@@ -30,7 +30,7 @@ class CreateUserAPIView(APIView):
 
     """
 
-    # authentication_classes = (JwtAuthentication, BearerAuthentication,)
+    authentication_classes = []
     # permission_classes = (IsStaff,)
     # throttle_classes = (EnrollmentUserThrottle,)
 
