@@ -3,7 +3,8 @@
 ```http
 POST http://localhost:18000/api/funix_portal/user/create_user
 Content-Type: application/json
-users: [
+
+[
     {
         "name": "full name",
         "username": "ntav0010",
