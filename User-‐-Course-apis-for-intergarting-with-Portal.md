@@ -17,6 +17,16 @@ users: [
 **invalid fields** will not create any users. http 400. 
 ```json
 {
+  "message": "Invalid data: user must be a dict." // invalid format: each user must be a dict
+}
+```
+```json
+{
+  "message": "users payload must be an array." // invalid payload
+}
+```
+```json
+{
   "message": "Invalid fields.",
   "errors": {
     "field1": ["error msg 1"],
