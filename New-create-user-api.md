@@ -1,6 +1,15 @@
 Ở branch feature/user_course_api
 
 ```python
+from django.views.decorators.csrf import csrf_exempt
+
+def check_missing_fields(fields, data):
+    errors = {}
+    for field in fields: 
+        if data.get(field) is None: 
+            errors[field] = ["This field is required"]
+    return errors
+
 class CreateUserAPIView(APIView):
     """
     **Use Case**
@@ -34,6 +43,7 @@ class CreateUserAPIView(APIView):
     # permission_classes = (IsStaff,)
     # throttle_classes = (EnrollmentUserThrottle,)
 
+    @method_decorator(csrf_exempt)
     def post(self, request):  # lint-amnesty, pylint: disable=missing-function-docstring
         data = request.data
 
