@@ -138,7 +138,7 @@ Content-Type: application/json
 ```
 
 ```http
-### enroll
+### unenroll
 POST https://test-xseries.funix.edu.vn/api/bulk_enroll/v1/bulk_enroll
 Content-Type: application/json
 
