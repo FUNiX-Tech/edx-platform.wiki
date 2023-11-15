@@ -25,26 +25,26 @@ users: [
 }
 ```
 
-**not invalid fields**
+**not invalid fields** http 200  
 ```json
+{
+    "message": "+-Created successfully x users. +-Failed to create y users.",
+    "results": [
         {
-            "message": "+-Created successfully x users. +-Failed to create y users.",
-            "results": [
-                {
-                    "user": {
-                        "name": "full name",
-                        "username": "user1",
-                        "email": "user1@example.com",
-                        "student_code": "student_code"
-                    },
-                    "ok": true/false,
-                    "errors": {
-                        "field1": ["error1", "error2"],
-                        "field2": ["error3", "error4"],
-                    }
-                }
-            ]
+            "user": {
+                "name": "full name",
+                "username": "user1",
+                "email": "user1@example.com",
+                "student_code": "student_code"
+            },
+            "ok": true/false,
+            "errors": {
+                "field1": ["error1", "error2"],
+                "field2": ["error3", "error4"],
+            }
         }
+    ]
+}
 ```
 
 ---
