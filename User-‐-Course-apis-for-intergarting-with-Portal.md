@@ -1,16 +1,67 @@
 
-## Create a user 
+## Create multiple users
 ```http
-POST http://localhost:18000/api/user/v1/account/registration/
-Content-Type: application/x-www-form-urlencoded
+POST http://localhost:18000/api/funix_portal/user/create_user
+Content-Type: application/json
+users: [
+    {
+        "name": "full name",
+        "username": "ntav0010",
+        "email": "ntav0009@@@example.com",
+        "password": "plain_text" // at least 8 characters
+    }
+]
+```
 
-name=asdsd
-&username=username
-&email=email
-&password=password
-&honor_code=True
-&country=VN
+**Response schema**
+```json
+{
+  "message": "msg",
+  "errors": {
+    "username": [
+      "User with username 'test0012' already exists."
+    ],
+    "email": [
+      "Email 'test0012@@example.com' is invalid."
+    ],
+    "password": [
+      "Password 'x' is invalid. Password must be at least 8 characters."
+    ]
+  }
+}
+```
 
+
+**Example response**
+
+```json
+{
+  "message": "Created successfully 1 users. Failed to create 1 users.",
+  "results": [
+    {
+      "ok": true,
+      "user": {
+        "username": "test0012",
+        "email": "test0012@example.com",
+        "name": "ddd",
+        "student_code": ""
+      },
+      "errors": {}
+    },
+    {
+      "ok": false,
+      "user": {
+        "name": "ddd",
+        "username": "test0013",
+        "email": "test0013@example.com",
+        "password": "aksjdflkajsflkaj"
+      },
+      "errors": {
+        "message": "Internal Server Error"
+      }
+    }
+  ]
+}
 ```
 ---
 
