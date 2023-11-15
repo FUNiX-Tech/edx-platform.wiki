@@ -13,7 +13,7 @@ users: [
 ]
 ```
 
-**Response schema**
+**Response schema**  
 **invalid fields** will not create any users. http 400. 
 ```json
 {
