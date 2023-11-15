@@ -14,55 +14,39 @@ users: [
 ```
 
 **Response schema**
+**invalid fields** will not create any users. http 400. 
 ```json
 {
-  "message": "msg",
+  "message": "Invalid fields.",
   "errors": {
-    "username": [
-      "User with username 'test0012' already exists."
-    ],
-    "email": [
-      "Email 'test0012@@example.com' is invalid."
-    ],
-    "password": [
-      "Password 'x' is invalid. Password must be at least 8 characters."
-    ]
+    "field1": ["error msg 1"],
+    "field2": ["error msg 2"]
   }
 }
 ```
 
-
-**Example response**
-
+**not invalid fields**
 ```json
-{
-  "message": "Created successfully 1 users. Failed to create 1 users.",
-  "results": [
-    {
-      "ok": true,
-      "user": {
-        "username": "test0012",
-        "email": "test0012@example.com",
-        "name": "ddd",
-        "student_code": ""
-      },
-      "errors": {}
-    },
-    {
-      "ok": false,
-      "user": {
-        "name": "ddd",
-        "username": "test0013",
-        "email": "test0013@example.com",
-        "password": "aksjdflkajsflkaj"
-      },
-      "errors": {
-        "message": "Internal Server Error"
-      }
-    }
-  ]
-}
+        {
+            "message": "+-Created successfully x users. +-Failed to create y users.",
+            "results": [
+                {
+                    "user": {
+                        "name": "full name",
+                        "username": "user1",
+                        "email": "user1@example.com",
+                        "student_code": "student_code"
+                    },
+                    "ok": true/false,
+                    "errors": {
+                        "field1": ["error1", "error2"],
+                        "field2": ["error3", "error4"],
+                    }
+                }
+            ]
+        }
 ```
+
 ---
 
 
