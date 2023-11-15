@@ -123,6 +123,44 @@ class CreateUserAPIView(APIView):
 Thêm api này vào lms/djangoapp/funix_portal_api/views.py. Nhớ import các lib liên quan. 
 Ở lms/urls.py thêm url tương ứng => done
 
+## request for rest client
+```http
+###
+POST https://test-xseries.funix.edu.vn/api/funix_portal/user/create_user
+Content-Type: application/json
 
+{
+    "name": "ddd",
+    "username": "test0001",
+    "email": "test0001@example.com",
+    "password": "Anhvu123456!"
+}
+```
+
+```http
+### enroll
+POST https://test-xseries.funix.edu.vn/api/bulk_enroll/v1/bulk_enroll
+Content-Type: application/json
+
+{
+    "identifiers":  "test0001@example.com",
+    "courses":"course-v1:courseorganization1+coursenumber1+courserun1",
+    "auto_enroll": true,
+    "email_students": false,
+    "action": "unenroll"
+}
+
+### enroll
+POST https://test-xseries.funix.edu.vn/api/bulk_enroll/v1/bulk_enroll
+Content-Type: application/json
+
+{
+    "identifiers":  "test0001@example.com",
+    "courses":"course-v1:e+funx_01+2023_1",
+    "auto_enroll": true,
+    "email_students": false,
+    "action": "enroll"
+}
+```
 
 
