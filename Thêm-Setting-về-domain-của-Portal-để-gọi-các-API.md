@@ -1,7 +1,7 @@
 Giả sử domain hiện tại của lms là: `https://test-xseries.funix.edu.vn`.  
 
 ### 1. Tạo site
-- Vào `https://test-xseries.funix.edu.vn)/admin/sites/site/`.  
+- Vào `https://test-xseries.funix.edu.vn/admin/sites/site/`.  
 - Tạo site: domain name: `https://test-xseries.funix.edu.vn`, display name: `openedx1`.
 
 ### 2. Tạo site configuration
