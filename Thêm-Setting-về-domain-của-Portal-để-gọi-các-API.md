@@ -4,6 +4,8 @@ Giả sử domain hiện tại của lms là: https://test-xseries.funix.edu.vn.
 - Vào https://test-xseries.funix.edu.vn/admin/sites/site/.  
 - Tạo site: domain name: `https://test-xseries.funix.edu.vn`, display name: `openedx1`.
 
+---
+
 ### 2. Tạo site configuration
 
 Vào http://localhost:18000/admin/site_configuration/siteconfiguration/, thêm site configuration cho `https://test-xseries.funix.edu.vn`, check `Enabled`, và json như sau (có thể thêm các config khác): 
@@ -12,6 +14,9 @@ Vào http://localhost:18000/admin/site_configuration/siteconfiguration/, thêm s
     "portal_domain": "https://staging-portal.funix.edu.vn"
 }
 ```
+
+---
+
 
 ### 3. Get config trong edx-platform
 Ví dụ 1 đoạn code lấy config:
