@@ -1,12 +1,12 @@
-Giả sử domain hiện tại của lms là: `https://test-xseries.funix.edu.vn`.  
+Giả sử domain hiện tại của lms là: https://test-xseries.funix.edu.vn.  
 
 ### 1. Tạo site
-- Vào `https://test-xseries.funix.edu.vn/admin/sites/site/`.  
+- Vào https://test-xseries.funix.edu.vn/admin/sites/site/.  
 - Tạo site: domain name: `https://test-xseries.funix.edu.vn`, display name: `openedx1`.
 
 ### 2. Tạo site configuration
 
-Vào `http://localhost:18000/admin/site_configuration/siteconfiguration/`, thêm site configuration cho `https://test-xseries.funix.edu.vn`, check `Enabled`, và json như sau (có thể thêm các config khác): 
+Vào http://localhost:18000/admin/site_configuration/siteconfiguration/, thêm site configuration cho `https://test-xseries.funix.edu.vn`, check `Enabled`, và json như sau (có thể thêm các config khác): 
 ```json
 {
     "portal_domain": "https://staging-portal.funix.edu.vn"
