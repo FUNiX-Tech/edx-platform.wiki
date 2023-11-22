@@ -1,4 +1,4 @@
-# Tutor config
+# Tutor deployment config
 ---
 
 ## config.yml
