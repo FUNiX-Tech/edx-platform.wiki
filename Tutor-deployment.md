@@ -1,6 +1,13 @@
 # Tutor deployment config
 ---
 
+## Set tutor env
+```shell
+export TUTOR_ROOT=TUTOR_ROOT_DIR
+export TUTOR_PLUGINS_ROOT=TUTOR_PLUGINS_DIR
+```
+---
+
 ## config.yml
 
 ```yml
