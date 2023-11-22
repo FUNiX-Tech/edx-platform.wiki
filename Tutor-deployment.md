@@ -194,3 +194,11 @@ msgstr "Dates & Progress"
 msgid "Date"
 msgstr "Dates & Progress"
 ```
+
+---
+
+## Create staff user
+
+```shell
+tutor local do createuser --staff --superuser yourusername user@email.com
+```
