@@ -1,5 +1,12 @@
 Copy django.po, djangojs.po file to $(tutor config printroot)/env/build/openedx/locale/language_code/LC_MESSAGES.
 
+Commands just for convenient:
+```shell
+cd $(tutor config printroot)/env/build/openedx
+mkdir -p locale/en/LC_MESSAGES locale/vi/LC_MESSAGES
+touch locale/en/LC_MESSAGES/django.po locale/vi/LC_MESSAGES/django.po
+```
+
 Then rebuild: 
 ```shell
 tutor images build openedx
