@@ -1,4 +1,4 @@
-# Tutor deployment config
+# Tutor deployment
 ---
 
 ## Set tutor env
