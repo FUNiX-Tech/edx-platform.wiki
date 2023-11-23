@@ -96,8 +96,15 @@ from tutor import hooks
 
 hooks.Filters.ENV_PATCHES.add_item(
     (
-        "common-env-features",
-        "ENABLE_BULK_ENROLLMENT_VIEW: true"
+        "openedx-cms-common-settings",
+        "FEATURES['ENABLE_BULK_ENROLLMENT_VIEW'] = True"
+    )
+)
+
+hooks.Filters.ENV_PATCHES.add_item(
+    (
+        "openedx-lms-common-settings",
+        "FEATURES['ENABLE_BULK_ENROLLMENT_VIEW'] = True",
     )
 )
 ```
