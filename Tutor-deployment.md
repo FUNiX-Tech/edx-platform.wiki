@@ -90,6 +90,18 @@ hooks.Filters.ENV_PATCHES.add_item(
 
 ```
 
+### enable bulk enroll plugin
+```python
+from tutor import hooks
+
+hooks.Filters.ENV_PATCHES.add_item(
+    (
+        "common-env-features",
+        "ENABLE_BULK_ENROLLMENT_VIEW: true"
+    )
+)
+```
+
 ### assignmentxblock plugin
 
 https://github.com/uuuuv/assignmentxblock/blob/main/README.md
