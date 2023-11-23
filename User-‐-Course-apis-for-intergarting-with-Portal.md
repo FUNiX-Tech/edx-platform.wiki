@@ -79,6 +79,25 @@ Content-Type: application/json
 
 Need to set `ENABLE_BULK_ENROLLMENT_VIEW` in lms.yml, studio.yml to `True` first.
 
+Tutor plugin: 
+```python
+from tutor import hooks
+
+hooks.Filters.ENV_PATCHES.add_item(
+    (
+        "openedx-cms-common-settings",
+        "FEATURES['ENABLE_BULK_ENROLLMENT_VIEW'] = True"
+    )
+)
+
+hooks.Filters.ENV_PATCHES.add_item(
+    (
+        "openedx-lms-common-settings",
+        "FEATURES['ENABLE_BULK_ENROLLMENT_VIEW'] = True",
+    )
+)
+```
+
 Currently auth validation is temporarily removed so anynomous can use this api.
 
 - `auto_enroll`: When set to `true`, students will be enrolled as soon as they register.
