@@ -19,9 +19,7 @@ Vào http://localhost:18000/admin/site_configuration/siteconfiguration/, thêm s
 
 
 ### 3. Get config trong edx-platform
-Ví dụ 1 đoạn code lấy config:
-
-**Code lấy config dựa vào LMS_BASE:**
+**Ví dụ code lấy config dựa vào LMS_BASE:**
 ```python
 from openedx.core.djangoapps.site_configuration.models import SiteConfiguration
 from django.contrib.sites.models import Site
