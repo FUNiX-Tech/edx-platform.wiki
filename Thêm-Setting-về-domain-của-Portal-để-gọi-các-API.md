@@ -44,6 +44,10 @@ portal_domain = get_config('openedx1', 'portal_domain')
 Tạo site với domain = LMS_BASE, tên hiển thị tùy ý > tạo site config, enable.
 **Code lấy config dựa vào LMS_BASE:**
 ```python
+from openedx.core.djangoapps.site_configuration.models import SiteConfiguration
+from django.contrib.sites.models import Site
+from django.conf import settings
+
 def get_site_config(domain, setting_name):
     try:
         site = Site.objects.get(domain=domain)
