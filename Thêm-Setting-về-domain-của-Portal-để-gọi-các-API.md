@@ -38,3 +38,21 @@ portal_domain = get_config('openedx1', 'portal_domain')
 ```
 
 **Nguồn:** [Configuring Open edX Sites](https://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/latest/configuration/sites/index.html)
+
+---
+## Ví dụ khác
+Tạo site với domain = LMS_BASE, tên hiển thị tùy ý > tạo site config, enable.
+**Code lấy config dựa vào LMS_BASE:**
+```python
+def get_site_config(domain, setting_name):
+    try:
+        site = Site.objects.get(domain=domain)
+        site_config = SiteConfiguration.objects.get(site=site)
+        return site_config.get_value(setting_name)
+    except Exception as e:
+        print(str(e))
+        return None
+    
+LMS_BASE = settings.get('LMS_BASE') 
+PORTAL_HOST = get_site_config(LMS_BASE, 'PORTAL_HOST') 
+```
