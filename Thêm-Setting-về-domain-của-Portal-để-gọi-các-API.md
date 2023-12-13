@@ -29,7 +29,7 @@ def get_config(site_name, setting_name):
     try:
         site = Site.objects.get(name=site_name)
         site_config = SiteConfiguration.objects.get(site=site)
-        return site_config.get_value("portal_domain")
+        return site_config.get_value(setting_name)
     except Exception as e:
         print(str(e))
         return None
